@@ -279,6 +279,320 @@ header {
     cursor: pointer;
     margin-top: 18px;
     font-size: 16px;
+    width: 100%;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.checkout-btn:hover {
+    background: #1a6e2d;
+}
+
+/* TABLE SELECTOR IN CART */
+.table-box {
+    margin-top: 20px;
+    padding: 16px;
+    background: #fffaf2;
+    border: 1px solid #f0d7b5;
+    border-radius: 10px;
+}
+
+.table-box-title {
+    font-size: 15px;
+    font-weight: bold;
+    color: #402216;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.your-table-card {
+    max-width: 520px;
+    margin: 0 auto 20px;
+    background: linear-gradient(135deg, #25160f 0%, #4a2614 100%);
+    color: white;
+    border: 2px solid #ffbd59;
+    border-radius: 14px;
+    padding: 13px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    box-shadow: 0 5px 18px rgba(37, 22, 15, 0.22);
+}
+
+.your-table-label {
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #ffe2b3;
+}
+
+.your-table-val {
+    background: #ffbd59;
+    color: #25160f;
+    padding: 6px 15px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+}
+
+.order-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.order-inputs input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d5c4b0;
+    border-radius: 7px;
+    font-size: 13px;
+    outline: none;
+}
+
+.order-inputs input:focus {
+    border-color: #e88b26;
+}
+
+.table-banner {
+    background: #fff3cd;
+    color: #664d03;
+    border-bottom: 1px solid #ffe69c;
+    text-align: center;
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: bold;
+    display: none;
+}
+
+.success-icon {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.success-summary {
+    background: #f8f5f0;
+    border: 1px solid #e6ddd0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin: 14px 0;
+    font-size: 13px;
+    line-height: 1.6;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.confirm-wait-box {
+    margin: 10px 0 12px;
+    padding: 10px 12px;
+    border-radius: 9px;
+    background: #fff8e6;
+    border: 1px solid #f5c518;
+    color: #855a00;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.confirm-wait-box.ready {
+    background: #e9fce8;
+    border-color: #22c55e;
+    color: #166534;
+}
+
+.ent-unlock-btn {
+    display: none;
+    flex: 2;
+    padding: 12px 14px;
+    border: none;
+    background: linear-gradient(135deg, #6d28d9, #9333ea);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    animation: popIn .3s ease;
+}
+
+.ent-unlock-btn.visible {
+    display: inline-block;
+}
+
+.ent-banner {
+    display: none;
+    background: linear-gradient(90deg, #4c1d95, #6d28d9, #7e22ce);
+    color: white;
+    padding: 11px 5%;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    border-bottom: 2px solid #c084fc;
+}
+
+.ent-banner.visible {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.ent-banner-btn {
+    background: #ffbd59;
+    color: #25160f;
+    padding: 7px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+}
+
+/* BILL, PAYMENT & FEEDBACK FLOW */
+.bill-box {
+    max-width: 460px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.bill-receipt {
+    background: #fffdf8;
+    border: 1px dashed #c8b294;
+    border-radius: 10px;
+    padding: 14px;
+    margin: 12px 0;
+    font-size: 13px;
+}
+
+.bill-head-line {
+    text-align: center;
+    border-bottom: 1px dashed #d6c5ad;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+}
+
+.pay-methods-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 8px;
+    margin: 10px 0 12px;
+}
+
+.pay-method-btn {
+    padding: 10px 8px;
+    border: 2px solid #e2d5c3;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+    color: #402216;
+    text-align: center;
+    transition: .16s;
+}
+
+.pay-method-btn:hover { border-color: #e88b26; }
+.pay-method-btn.selected {
+    border-color: #218838;
+    background: #e9fce8;
+    color: #166534;
+}
+
+.pay-detail-box {
+    background: #f8f5f0;
+    border: 1px solid #e6ddd0;
+    border-radius: 9px;
+    padding: 10px 12px;
+    font-size: 13px;
+    color: #444;
+    margin-bottom: 14px;
+}
+
+.pay-detail-box input {
+    width: 100%;
+    margin-top: 8px;
+    padding: 9px 11px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.stars-row {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 12px 0 6px;
+}
+
+.star-btn {
+    font-size: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    filter: grayscale(1) opacity(0.45);
+    transition: transform .15s, filter .15s;
+}
+
+.star-btn.lit {
+    filter: none;
+    transform: scale(1.12);
+}
+
+.fb-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    justify-content: center;
+    margin: 10px 0 12px;
+}
+
+.fb-tag-btn {
+    padding: 6px 11px;
+    border-radius: 20px;
+    border: 1px solid #d58a39;
+    background: white;
+    color: #572c19;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.fb-tag-btn.selected {
+    background: #8c431d;
+    color: white;
+    border-color: #8c431d;
+}
+
+.fb-textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d5c4b0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    min-height: 70px;
+    resize: vertical;
+    margin-bottom: 12px;
+    outline: none;
+}
+
+.fb-textarea:focus { border-color: #e88b26; }
+
+@media(max-width:600px) {
+    .order-inputs {
+        grid-template-columns: 1fr;
+    }
 }
 
 /* CUSTOMIZATION MODAL */
@@ -495,8 +809,8 @@ footer {
         <p>Bisht Garhwali Restaurant</p>
     </div>
 
-    <div style="display: flex; gap: 10px; align-items: center;">
-        <a href="qr-card.html" style="background: rgba(255,255,255,0.12); color: #ffbd59; padding: 12px 16px; border-radius: 7px; text-decoration: none; font-size: 14px; font-weight: bold; border: 1px solid #ffbd59; display: inline-flex; align-items: center; gap: 6px;">
+    <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: center;">
+        <a href="qr-card.html" style="background: rgba(255,255,255,0.12); color: #ffbd59; padding: 11px 15px; border-radius: 7px; text-decoration: none; font-size: 14px; font-weight: bold; border: 1px solid #ffbd59; display: inline-flex; align-items: center; gap: 6px;">
             📱 QR Card
         </a>
         <button class="cart-button" onclick="toggleCart()">
@@ -504,6 +818,12 @@ footer {
         </button>
     </div>
 </header>
+
+<div class="table-banner" id="activeTableBanner"></div>
+<div class="ent-banner" id="entertainmentUnlockedBar">
+    <span>🎉 Order Confirmed!</span>
+    <a href="entertainment.html" class="ent-banner-btn">✨ Open Entertainment &amp; Wi-Fi →</a>
+</div>
 
 <!-- HERO -->
 <section class="hero">
@@ -516,6 +836,11 @@ footer {
 
 <!-- MENU -->
 <section class="menu-section">
+
+    <div class="your-table-card" id="yourTableCard">
+        <span class="your-table-label">🪑 YOUR TABLE NO.</span>
+        <strong class="your-table-val" id="yourTableValue">COUNTER / DIRECT</strong>
+    </div>
 
     <div class="menu-heading">
         <h2>Our Delicious Menu</h2>
@@ -552,15 +877,150 @@ footer {
 
     <div id="cartItems"></div>
 
+    <!-- AUTO-DETECTED TABLE INFO (NO MANUAL SELECTION) -->
+    <div class="table-box" id="tableBox">
+        <div class="table-box-title">
+            <span>🪑 Order For (Detected from QR)</span>
+            <span id="selectedTableBadge" style="font-size:13px; color:#8c431d; background:#fff3cd; padding:4px 10px; border-radius:14px; border:1px solid #ffe69c;">Counter Order</span>
+        </div>
+
+        <div class="order-inputs">
+            <input type="text" id="customerName" placeholder="👤 Your Name (Optional)">
+            <input type="text" id="orderNote" placeholder="📝 Note for Chef (e.g. Less oil, No onion)">
+        </div>
+    </div>
+
     <div class="total">
         Total: ₹<span id="totalPrice">0</span>
     </div>
 
     <button class="checkout-btn" onclick="checkout()">
-        Place Order
+        🍽️ Place Order & Send to Kitchen
     </button>
 
 </section>
+
+<!-- ORDER CONFIRMATION MODAL -->
+<div class="modal-overlay" id="orderSuccessModal">
+    <div class="modal-box">
+        <div class="success-icon">✅</div>
+        <div class="modal-item-name" style="text-align:center;" id="successTitle">Order Confirmed!</div>
+        <div class="modal-item-price" style="text-align:center; margin-bottom:10px;" id="successMeta"></div>
+        <div style="text-align:center; font-size:13px; color:#218838; font-weight:bold; background:#e9fce8; padding:8px; border-radius:8px;">
+            ⏱️ Estimated Preparation Time: 15 Minutes per item
+        </div>
+        <div class="success-summary" id="successSummary"></div>
+        <div class="confirm-wait-box" id="confirmTimerBox">
+            ⏳ Order Confirmed! Entertainment option unlocking in <span id="confirmSec">5</span>s...
+        </div>
+        <div class="modal-actions">
+            <button class="btn-cancel" onclick="closeSuccessModal()">OK, Order More</button>
+            <a href="entertainment.html" class="ent-unlock-btn" id="entBtnModal">✨ Open Entertainment →</a>
+        </div>
+    </div>
+</div>
+
+<!-- ORDER READY -> BILL -> PAYMENT -> CONFIRM -> FEEDBACK -> THANK YOU MODAL -->
+<div class="modal-overlay" id="billFlowModal">
+    <div class="modal-box bill-box">
+
+        <!-- STAGE 1: ORDER READY (5 SECONDS) -->
+        <div id="billStageReady">
+            <div class="success-icon">🍽️🔔</div>
+            <div class="modal-item-name" style="text-align:center; font-size:22px; color:#218838;">Your Order is Ready!</div>
+            <div class="modal-item-price" style="text-align:center; margin-bottom:10px;" id="readyOrderMeta"></div>
+            <div style="text-align:center; background:#e9fce8; color:#166534; padding:12px; border-radius:10px; font-size:14px; font-weight:600; line-height:1.5;">
+                Aapka swadisht khana table par serve kar diya gaya hai! ❤️<br>
+                Swad ka aanand lein!
+            </div>
+            <div class="confirm-wait-box" id="billWaitBox" style="margin-top:14px;">
+                🧾 Aapka Bill <span id="billWaitSec">5</span> second me aa raha hai...
+            </div>
+        </div>
+
+        <!-- STAGE 2: BILL & PAYMENT OPTIONS -->
+        <div id="billStagePay" style="display:none;">
+            <div class="modal-item-name" style="text-align:center;">🧾 Your Restaurant Bill</div>
+            <div class="bill-receipt" id="billReceiptBox"></div>
+
+            <div class="modal-section-title">💳 Select Payment Method</div>
+            <div class="pay-methods-grid" id="payMethodsGrid">
+                <button type="button" class="pay-method-btn selected" data-method="Cash" onclick="selectPayMethod(this)">💵 Cash</button>
+                <button type="button" class="pay-method-btn" data-method="GPay" onclick="selectPayMethod(this)">📱 GPay</button>
+                <button type="button" class="pay-method-btn" data-method="Amazon Pay" onclick="selectPayMethod(this)">🟠 Amazon Pay</button>
+                <button type="button" class="pay-method-btn" data-method="BHIM UPI" onclick="selectPayMethod(this)">🇮🇳 BHIM UPI</button>
+                <button type="button" class="pay-method-btn" data-method="Card" onclick="selectPayMethod(this)">💳 Card</button>
+            </div>
+
+            <div class="pay-detail-box" id="payDetailBox"></div>
+
+            <button type="button" class="checkout-btn" id="payNowBtn" style="margin-top:0;" onclick="confirmBillPayment()">
+                ✅ Pay ₹0 &amp; Confirm
+            </button>
+        </div>
+
+        <!-- STAGE 3: PAYMENT CONFIRMED -->
+        <div id="billStagePaid" style="display:none; text-align:center;">
+            <div class="success-icon">✅</div>
+            <div class="modal-item-name" style="color:#218838; font-size:22px;">Payment Confirmed!</div>
+            <div class="modal-item-price" id="paidSummaryMeta" style="margin:8px 0 12px;"></div>
+            <div style="background:#e9fce8; border:1px solid #86efac; border-radius:10px; padding:12px; font-size:13px; color:#166534; font-weight:600; margin-bottom:14px;">
+                Aapka bill successfully pay ho gaya hai! 🎉<br>
+                <span id="fbAutoHint">⭐ Feedback option 2 second me khul raha hai...</span>
+            </div>
+            <button type="button" class="btn-add-confirm" style="width:100%;" onclick="openFeedbackStage()">
+                ⭐ Give Feedback Now →
+            </button>
+        </div>
+
+        <!-- STAGE 4: FEEDBACK FORM -->
+        <div id="billStageFeedback" style="display:none;">
+            <div class="modal-item-name" style="text-align:center;">⭐ Customer Feedback</div>
+            <div style="text-align:center; font-size:13px; color:#666; margin-top:4px;">
+                Humein batayein aapko hamara khana aur service kaisi lagi!
+            </div>
+
+            <div class="stars-row" id="starsRow">
+                <button type="button" class="star-btn" data-star="1" onclick="setFeedbackStar(1)">⭐</button>
+                <button type="button" class="star-btn" data-star="2" onclick="setFeedbackStar(2)">⭐</button>
+                <button type="button" class="star-btn" data-star="3" onclick="setFeedbackStar(3)">⭐</button>
+                <button type="button" class="star-btn" data-star="4" onclick="setFeedbackStar(4)">⭐</button>
+                <button type="button" class="star-btn" data-star="5" onclick="setFeedbackStar(5)">⭐</button>
+            </div>
+            <div id="starRatingText" style="text-align:center; font-size:13px; font-weight:bold; color:#8c431d; margin-bottom:8px;">
+                Kripya Star Rating select karein
+            </div>
+
+            <div class="fb-tags" id="fbTags">
+                <button type="button" class="fb-tag-btn" onclick="toggleFbTag(this)">😋 Tasty Food</button>
+                <button type="button" class="fb-tag-btn" onclick="toggleFbTag(this)">⚡ Fast Service</button>
+                <button type="button" class="fb-tag-btn" onclick="toggleFbTag(this)">👨‍🍳 Great Chef</button>
+                <button type="button" class="fb-tag-btn" onclick="toggleFbTag(this)">📶 Good Wi-Fi</button>
+                <button type="button" class="fb-tag-btn" onclick="toggleFbTag(this)">🧼 Clean Table</button>
+            </div>
+
+            <textarea id="fbComment" class="fb-textarea" placeholder="Apna review ya suggestion likhein (Optional)..."></textarea>
+            <button type="button" class="checkout-btn" style="margin-top:0;" onclick="submitCustomerFeedback()">
+                📨 Submit Feedback
+            </button>
+        </div>
+
+        <!-- STAGE 5: THANK YOU -->
+        <div id="billStageThankYou" style="display:none; text-align:center;">
+            <div class="success-icon">🙏✨</div>
+            <div class="modal-item-name" style="color:#8c431d; font-size:24px;">Thank You So Much!</div>
+            <div style="font-size:14px; color:#444; line-height:1.65; margin:12px 0;">
+                Aapke keemti feedback aur payment ke liye dil se dhanyavaad ❤️!<br>
+                <strong>बिष्ट गढ़वाली रेस्टोरेंट</strong> me fir se padhariyega!
+            </div>
+            <div id="thankYouSummary" style="background:#fffaf2; border:1px solid #f0d7b5; border-radius:10px; padding:10px; font-size:13px; color:#572c19; margin-bottom:16px;"></div>
+            <button type="button" class="btn-add-confirm" style="width:100%;" onclick="closeBillModal()">
+                🏠 Back to Menu
+            </button>
+        </div>
+
+    </div>
+</div>
 
 <!-- CUSTOMIZATION MODAL -->
 <div class="modal-overlay" id="customModal">
@@ -1189,40 +1649,548 @@ function toggleCart() {
     }
 }
 
-// DEMO CHECKOUT
+// KITCHEN ORDER STORAGE & SYNC
+const KITCHEN_STORAGE_KEY = "bisht_kitchen_orders";
+const kitchenChannel = typeof BroadcastChannel !== "undefined"
+    ? new BroadcastChannel("bisht_kitchen_channel")
+    : null;
+
+const SCANNED_TABLE_KEY = "bisht_scanned_table";
+let selectedTable = "Counter";
+let isQrScannedTable = false;
+
+function applyDetectedTable(tableName, fromQr) {
+    selectedTable = tableName;
+    isQrScannedTable = Boolean(fromQr);
+
+    const cardLabel = document.querySelector("#yourTableCard .your-table-label");
+    const cardVal = document.getElementById("yourTableValue");
+    const badge = document.getElementById("selectedTableBadge");
+    const banner = document.getElementById("activeTableBanner");
+
+    if (tableName === "Takeaway") {
+        if (cardLabel) cardLabel.textContent = "🛍️ TAKEAWAY";
+        if (cardVal) cardVal.textContent = "TAKEAWAY";
+        if (badge) badge.textContent = "🛍️ Takeaway (Parcel)";
+        banner.style.display = "block";
+        banner.innerHTML = `🛍️ <strong>TAKEAWAY</strong> &nbsp;•&nbsp; Parcel Order &nbsp;•&nbsp; Est. Preparation Time: 15 Minutes`;
+    } else if (tableName.startsWith("Table ")) {
+        if (cardLabel) cardLabel.textContent = "🪑 YOUR TABLE NO. :";
+        if (cardVal) cardVal.textContent = tableName.toUpperCase();
+        if (badge) badge.textContent = "🪑 " + tableName;
+        banner.style.display = "block";
+        banner.innerHTML = `🪑 <strong>YOUR TABLE NO. : ${escapeHtml(tableName.toUpperCase())}</strong> &nbsp;•&nbsp; Est. Preparation Time: 15 Minutes`;
+    } else {
+        if (cardLabel) cardLabel.textContent = "📱 YOUR TABLE NO.";
+        if (cardVal) cardVal.textContent = "SCAN TABLE QR";
+        if (badge) badge.textContent = "📱 Counter / Direct Order";
+        banner.style.display = "none";
+    }
+}
+
+function detectTableFromURL() {
+    const params = new URLSearchParams(window.location.search);
+    const t = params.get("table");
+
+    if (t) {
+        let detected = "";
+        if (t.trim().toLowerCase() === "takeaway") {
+            detected = "Takeaway";
+        } else {
+            const num = parseInt(t.replace(/[^0-9]/g, ""), 10);
+            if (num >= 1) detected = "Table " + num;
+        }
+        if (detected) {
+            sessionStorage.setItem(SCANNED_TABLE_KEY, detected);
+            applyDetectedTable(detected, true);
+            return;
+        }
+    }
+
+    // Preserve scanned table across page navigation (e.g. returning from entertainment or ?bill=)
+    const saved = sessionStorage.getItem(SCANNED_TABLE_KEY);
+    if (saved) {
+        applyDetectedTable(saved, true);
+    } else {
+        applyDetectedTable("Counter", false);
+    }
+}
+
+function formatCustomText(item) {
+    const parts = [];
+    if (item.spice && item.spice !== "None") {
+        parts.push(item.spice.includes("Choco") ? ("🍫 " + item.spice) : (spiceEmoji(item.spice) + " " + item.spice + " Spice"));
+    }
+    if (item.cheese && item.cheese !== "None") {
+        parts.push(item.cheese === "Extra" ? "🧀🧀 Extra Cheese (+₹25)" : "🧀 Normal Cheese");
+    }
+    return parts.join(", ");
+}
+
+function escapeHtml(str) {
+    return String(str).replace(/[&<>"']/g, function(ch) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[ch];
+    });
+}
+
+const ENT_PASS_KEY = "bisht_entertainment_pass";
+const ENT_SESSION_KEY = "bisht_order_session";
+const ACTIVE_TABLES_KEY = "bisht_active_tables";
+let confirmCountdownTimer = null;
+
+function registerActiveTable(tableName, orderId, customerName) {
+    const now = Date.now();
+    let list = [];
+    try {
+        list = JSON.parse(localStorage.getItem(ACTIVE_TABLES_KEY) || "[]");
+        if (!Array.isArray(list)) list = [];
+    } catch (e) { list = []; }
+    list = list.filter(t => t.activeUntil > now && t.table !== tableName);
+    list.push({
+        table: tableName,
+        orderId: orderId,
+        customerName: customerName || "Guest",
+        activeUntil: now + 20 * 60 * 1000
+    });
+    localStorage.setItem(ACTIVE_TABLES_KEY, JSON.stringify(list));
+}
+
+function grantEntertainmentPass(order) {
+    const pass = {
+        version: 2,
+        orderId: order.orderId,
+        table: order.table,
+        customerName: order.customerName,
+        orderedAt: order.createdAt,
+        gameStartedAt: null,
+        gameExpiresAt: null,
+        expired: false
+    };
+    localStorage.setItem(ENT_PASS_KEY, JSON.stringify(pass));
+    sessionStorage.setItem(ENT_SESSION_KEY, order.orderId);
+    registerActiveTable(order.table, order.orderId, order.customerName);
+}
+
+function checkEntertainmentBanner() {
+    const bar = document.getElementById("entertainmentUnlockedBar");
+    if (!bar) return;
+    try {
+        const pass = JSON.parse(localStorage.getItem(ENT_PASS_KEY) || "null");
+        const sessionOrderId = sessionStorage.getItem(ENT_SESSION_KEY);
+        if (
+            pass &&
+            pass.version === 2 &&
+            pass.orderId &&
+            sessionOrderId === pass.orderId &&
+            !pass.expired &&
+            (!pass.gameExpiresAt || Date.now() < pass.gameExpiresAt) &&
+            (Date.now() - pass.orderedAt >= 5000)
+        ) {
+            bar.classList.add("visible");
+            return;
+        }
+    } catch (e) {}
+    bar.classList.remove("visible");
+}
+
+function saveOrderToKitchen(order) {
+    let orders = [];
+    try {
+        orders = JSON.parse(localStorage.getItem(KITCHEN_STORAGE_KEY) || "[]");
+        if (!Array.isArray(orders)) orders = [];
+    } catch (e) {
+        orders = [];
+    }
+    orders.unshift(order);
+    localStorage.setItem(KITCHEN_STORAGE_KEY, JSON.stringify(orders));
+    if (kitchenChannel) {
+        kitchenChannel.postMessage({ type: "NEW_ORDER", order: order });
+    }
+}
+
+function closeSuccessModal() {
+    document.getElementById("orderSuccessModal").classList.remove("active");
+}
+
+document.getElementById("orderSuccessModal").addEventListener("click", function(e) {
+    if (e.target === this) closeSuccessModal();
+});
+
+// SEND ORDER TO KITCHEN
 
 function checkout() {
 
-    if(cart.length === 0) {
+    if (cart.length === 0) {
         alert("Please add food items first!");
         return;
     }
 
-    let orderDetails = cart.map(item =>
-        item.name + " x " + item.quantity +
-        "  [" + spiceEmoji(item.spice) + " " + item.spice + " Spice" +
-        (item.cheese === "None" ? "" :
-         item.cheese === "Extra" ? ", Extra Cheese +₹25" : ", Normal Cheese") +
-        "]"
-    ).join("\n");
+    if (!selectedTable) {
+        selectedTable = "Counter";
+    }
 
-    let total = cart.reduce(
-        (sum,item) => sum + item.price * item.quantity, 0
+    const now = Date.now();
+    const prepDurationMs = 15 * 60 * 1000; // 15 minutes per item
+    const customerName = document.getElementById("customerName").value.trim();
+    const orderNote = document.getElementById("orderNote").value.trim();
+
+    const total = cart.reduce(
+        (sum, item) => sum + item.price * item.quantity, 0
     );
 
-    alert(
-        "🍽️ Your Order Summary\n\n" +
-        orderDetails +
-        "\n\nTotal Amount: ₹" + total +
-        "\n\nDemo order placed successfully! 🎉"
-    );
+    const newOrder = {
+        orderId: "ORD-" + Math.floor(1000 + Math.random() * 9000),
+        table: selectedTable,
+        customerName: customerName || "Guest",
+        note: orderNote,
+        createdAt: now,
+        status: "cooking",
+        total: total,
+        items: cart.map((item, idx) => ({
+            uid: now + "_" + idx + "_" + Math.random().toString(36).slice(2, 6),
+            id: item.id,
+            name: item.name,
+            quantity: item.quantity,
+            price: item.price,
+            spice: item.spice,
+            cheese: item.cheese,
+            prepMinutes: 15,
+            startedAt: now,
+            dueAt: now + prepDurationMs,
+            done: false,
+            doneAt: null
+        }))
+    };
 
+    saveOrderToKitchen(newOrder);
+    grantEntertainmentPass(newOrder);
+
+    const summaryHtml = newOrder.items.map(item => {
+        const custom = formatCustomText(item);
+        return `<div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid #e6ddd0;">
+            <div><strong>${item.quantity}× ${escapeHtml(item.name)}</strong>${custom ? `<br><small style="color:#666;">${escapeHtml(custom)}</small>` : ""}</div>
+            <div><strong>₹${item.price * item.quantity}</strong></div>
+        </div>`;
+    }).join("") + (newOrder.note ? `<div style="margin-top:8px; color:#8c431d;"><strong>📝 Note:</strong> ${escapeHtml(newOrder.note)}</div>` : "")
+      + `<div style="margin-top:8px; text-align:right; font-size:15px;"><strong>Total: ₹${total}</strong></div>`;
+
+    document.getElementById("successTitle").textContent = "Order Confirmed & Sent to Kitchen!";
+    document.getElementById("successMeta").textContent = `${newOrder.orderId}  •  🪑 ${newOrder.table}  •  👤 ${newOrder.customerName}`;
+    document.getElementById("successSummary").innerHTML = summaryHtml;
+
+    // 5-second confirmation countdown before revealing Entertainment button
+    if (confirmCountdownTimer) clearInterval(confirmCountdownTimer);
+    const waitBox = document.getElementById("confirmTimerBox");
+    const entBtnModal = document.getElementById("entBtnModal");
+    waitBox.classList.remove("ready");
+    entBtnModal.classList.remove("visible");
+    let secLeft = 5;
+    waitBox.innerHTML = `⏳ Order Confirmed! Entertainment option unlocking in <span id="confirmSec">${secLeft}</span>s...`;
+
+    confirmCountdownTimer = setInterval(() => {
+        secLeft--;
+        if (secLeft > 0) {
+            const secEl = document.getElementById("confirmSec");
+            if (secEl) secEl.textContent = secLeft;
+        } else {
+            clearInterval(confirmCountdownTimer);
+            confirmCountdownTimer = null;
+            waitBox.classList.add("ready");
+            waitBox.innerHTML = "🎉 Unlocked! Ab aap Entertainment &amp; Wi-Fi use kar sakte hain!";
+            entBtnModal.classList.add("visible");
+            document.getElementById("entertainmentUnlockedBar").classList.add("visible");
+        }
+    }, 1000);
+
+    document.getElementById("orderSuccessModal").classList.add("active");
+
+    // Reset cart & note (keep selected table so customer can order again easily)
+    cart = [];
+    document.getElementById("orderNote").value = "";
+    document.getElementById("cartSection").style.display = "none";
+    updateCart();
 }
 
 // INITIAL LOAD
 
+detectTableFromURL();
 renderMenu();
 updateCart();
+checkEntertainmentBanner();
+setInterval(checkEntertainmentBanner, 2000);
+
+// ─── ORDER READY -> 5S BILL -> PAYMENT -> CONFIRM -> FEEDBACK -> THANK YOU ───
+const PAID_ORDERS_KEY = "bisht_paid_orders";
+const FEEDBACKS_KEY = "bisht_customer_feedbacks";
+const SERVED_EVENT_KEY = "bisht_served_order_event";
+
+let activeBillOrder = null;
+let billWaitTimer = null;
+let fbAutoTimer = null;
+let selectedPayMethod = "Cash";
+let selectedFbStars = 0;
+let lastPaymentTxn = "";
+
+function getPaidOrderIds() {
+    try {
+        const arr = JSON.parse(localStorage.getItem(PAID_ORDERS_KEY) || "[]");
+        return Array.isArray(arr) ? arr : [];
+    } catch (e) { return []; }
+}
+
+function showBillStage(stageId) {
+    ["billStageReady", "billStagePay", "billStagePaid", "billStageFeedback", "billStageThankYou"].forEach(id => {
+        document.getElementById(id).style.display = (id === stageId) ? "block" : "none";
+    });
+}
+
+function startServedBillFlow(order) {
+    if (!order || !order.orderId) return;
+    if (getPaidOrderIds().includes(order.orderId) || order.paid) return;
+    if (activeBillOrder && activeBillOrder.orderId === order.orderId) return;
+
+    activeBillOrder = order;
+    selectedPayMethod = "Cash";
+    selectedFbStars = 0;
+    lastPaymentTxn = "";
+
+    // Close order-success modal if still open
+    closeSuccessModal();
+
+    // Stage 1: Order Ready message for 5 seconds
+    document.getElementById("readyOrderMeta").textContent =
+        `${order.orderId}  •  🪑 ${order.table}  •  👤 ${order.customerName || "Guest"}`;
+
+    let sec = 5;
+    document.getElementById("billWaitBox").innerHTML =
+        `🧾 Aapka Bill <span id="billWaitSec">${sec}</span> second me aa raha hai...`;
+    showBillStage("billStageReady");
+    document.getElementById("billFlowModal").classList.add("active");
+
+    if (billWaitTimer) clearInterval(billWaitTimer);
+    billWaitTimer = setInterval(() => {
+        sec--;
+        if (sec > 0) {
+            const el = document.getElementById("billWaitSec");
+            if (el) el.textContent = sec;
+        } else {
+            clearInterval(billWaitTimer);
+            billWaitTimer = null;
+            openBillPaymentStage();
+        }
+    }, 1000);
+}
+
+function openBillPaymentStage() {
+    if (!activeBillOrder) return;
+    const o = activeBillOrder;
+    const timeStr = new Date(o.servedAt || Date.now()).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+
+    const rowsHtml = o.items.map(it => {
+        const custom = formatCustomText(it);
+        return `<div style="display:flex; justify-content:space-between; padding:5px 0; border-bottom:1px solid #efe6d8;">
+            <div><strong>${it.quantity}× ${escapeHtml(it.name)}</strong>${custom ? `<br><small style="color:#777;">${escapeHtml(custom)}</small>` : ""}</div>
+            <div><strong>₹${it.price * it.quantity}</strong></div>
+        </div>`;
+    }).join("");
+
+    document.getElementById("billReceiptBox").innerHTML = `
+        <div class="bill-head-line">
+            <strong>🍽️ बिष्ट गढ़वाली रेस्टोरेंट</strong><br>
+            <small style="color:#666;">Order ${escapeHtml(o.orderId)} • 🪑 ${escapeHtml(o.table)} • ${timeStr}</small>
+        </div>
+        ${rowsHtml}
+        <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:16px; color:#8c431d;">
+            <strong>Grand Total</strong>
+            <strong>₹${o.total}</strong>
+        </div>`;
+
+    document.querySelectorAll(".pay-method-btn").forEach(b => b.classList.remove("selected"));
+    document.querySelector('.pay-method-btn[data-method="Cash"]').classList.add("selected");
+    selectedPayMethod = "Cash";
+    renderPaymentDetailBox();
+    document.getElementById("payNowBtn").textContent = `✅ Pay ₹${o.total} & Confirm`;
+    showBillStage("billStagePay");
+}
+
+function selectPayMethod(btn) {
+    document.querySelectorAll(".pay-method-btn").forEach(b => b.classList.remove("selected"));
+    btn.classList.add("selected");
+    selectedPayMethod = btn.dataset.method;
+    renderPaymentDetailBox();
+}
+
+function renderPaymentDetailBox() {
+    if (!activeBillOrder) return;
+    const total = activeBillOrder.total;
+    const box = document.getElementById("payDetailBox");
+    if (selectedPayMethod === "Cash") {
+        box.innerHTML = `💵 <strong>Cash Payment:</strong> Waiter ya Counter par <strong>₹${total}</strong> cash pay karein.`;
+    } else if (selectedPayMethod === "Card") {
+        box.innerHTML = `💳 <strong>Debit / Credit Card:</strong>
+            <input type="text" id="cardLast4" value="•••• •••• •••• 4242" placeholder="Card Number (Demo)">`;
+    } else {
+        box.innerHTML = `📲 <strong>${escapeHtml(selectedPayMethod)} Payment:</strong>
+            UPI ID: <strong>bishtrestaurant@upi</strong> par <strong>₹${total}</strong> pay karein.
+            <input type="text" id="upiRef" placeholder="UPI Ref / Mobile No. (Optional)">`;
+    }
+}
+
+function confirmBillPayment() {
+    if (!activeBillOrder) return;
+    const o = activeBillOrder;
+    const now = Date.now();
+    lastPaymentTxn = "TXN-" + Math.floor(100000 + Math.random() * 900000);
+
+    // Save paid order ID locally
+    const paidIds = getPaidOrderIds();
+    if (!paidIds.includes(o.orderId)) {
+        paidIds.push(o.orderId);
+        localStorage.setItem(PAID_ORDERS_KEY, JSON.stringify(paidIds));
+    }
+
+    // Update order in kitchen storage so Kitchen History shows Paid
+    try {
+        const kOrders = JSON.parse(localStorage.getItem(KITCHEN_STORAGE_KEY) || "[]");
+        const target = kOrders.find(x => x.orderId === o.orderId);
+        if (target) {
+            target.paid = true;
+            target.paymentMethod = selectedPayMethod;
+            target.paidAt = now;
+            target.txnId = lastPaymentTxn;
+            localStorage.setItem(KITCHEN_STORAGE_KEY, JSON.stringify(kOrders));
+            if (kitchenChannel) kitchenChannel.postMessage({ type: "SYNC_ORDERS" });
+        }
+    } catch (e) {}
+
+    document.getElementById("paidSummaryMeta").textContent =
+        `Paid ₹${o.total} via ${selectedPayMethod}  •  ${lastPaymentTxn}`;
+    showBillStage("billStagePaid");
+
+    // Reset feedback UI for Stage 4
+    selectedFbStars = 0;
+    document.querySelectorAll(".star-btn").forEach(b => b.classList.remove("lit"));
+    document.getElementById("starRatingText").textContent = "Kripya Star Rating select karein";
+    document.querySelectorAll(".fb-tag-btn").forEach(b => b.classList.remove("selected"));
+    document.getElementById("fbComment").value = "";
+
+    if (fbAutoTimer) clearTimeout(fbAutoTimer);
+    fbAutoTimer = setTimeout(() => {
+        openFeedbackStage();
+    }, 2500);
+}
+
+function openFeedbackStage() {
+    if (fbAutoTimer) { clearTimeout(fbAutoTimer); fbAutoTimer = null; }
+    showBillStage("billStageFeedback");
+}
+
+function setFeedbackStar(n) {
+    selectedFbStars = n;
+    document.querySelectorAll(".star-btn").forEach(b => {
+        b.classList.toggle("lit", parseInt(b.dataset.star, 10) <= n);
+    });
+    const labels = ["", "😕 Poor", "🙂 Okay", "😊 Good", "😋 Delicious!", "🤩 Excellent ❤️"];
+    document.getElementById("starRatingText").textContent = `${n}/5 — ${labels[n]}`;
+}
+
+function toggleFbTag(btn) {
+    btn.classList.toggle("selected");
+}
+
+function submitCustomerFeedback() {
+    if (selectedFbStars === 0) {
+        document.getElementById("starRatingText").innerHTML =
+            '<span style="color:#c52b2b;">⚠️ Kripya kam se kam 1 Star select karein!</span>';
+        return;
+    }
+
+    const tags = Array.from(document.querySelectorAll(".fb-tag-btn.selected")).map(b => b.textContent);
+    const comment = document.getElementById("fbComment").value.trim();
+    const o = activeBillOrder;
+
+    try {
+        const list = JSON.parse(localStorage.getItem(FEEDBACKS_KEY) || "[]");
+        list.unshift({
+            orderId: o ? o.orderId : "",
+            table: o ? o.table : "",
+            rating: selectedFbStars,
+            tags,
+            comment,
+            createdAt: Date.now()
+        });
+        localStorage.setItem(FEEDBACKS_KEY, JSON.stringify(list));
+
+        if (o) {
+            const kOrders = JSON.parse(localStorage.getItem(KITCHEN_STORAGE_KEY) || "[]");
+            const target = kOrders.find(x => x.orderId === o.orderId);
+            if (target) {
+                target.feedbackRating = selectedFbStars;
+                localStorage.setItem(KITCHEN_STORAGE_KEY, JSON.stringify(kOrders));
+                if (kitchenChannel) kitchenChannel.postMessage({ type: "SYNC_ORDERS" });
+            }
+        }
+    } catch (e) {}
+
+    document.getElementById("thankYouSummary").innerHTML =
+        `<strong>Order:</strong> ${o ? escapeHtml(o.orderId) : "-"} &nbsp;•&nbsp; <strong>Paid:</strong> ₹${o ? o.total : 0} (${escapeHtml(selectedPayMethod)})<br>
+         <strong>Your Rating:</strong> ${"⭐".repeat(selectedFbStars)} (${selectedFbStars}/5)`;
+    showBillStage("billStageThankYou");
+}
+
+function closeBillModal() {
+    if (billWaitTimer) { clearInterval(billWaitTimer); billWaitTimer = null; }
+    if (fbAutoTimer) { clearTimeout(fbAutoTimer); fbAutoTimer = null; }
+    document.getElementById("billFlowModal").classList.remove("active");
+    activeBillOrder = null;
+}
+
+function checkServedOrdersForCustomer() {
+    if (activeBillOrder) return;
+    const paidIds = getPaidOrderIds();
+    const params = new URLSearchParams(window.location.search);
+    const urlBillOrderId = params.get("bill");
+
+    let targetOrderId = urlBillOrderId || sessionStorage.getItem(ENT_SESSION_KEY);
+    if (!targetOrderId) {
+        try {
+            const p = JSON.parse(localStorage.getItem(ENT_PASS_KEY) || "null");
+            if (p && p.version === 2 && p.orderId) targetOrderId = p.orderId;
+        } catch (e) {}
+    }
+    if (!targetOrderId || paidIds.includes(targetOrderId)) return;
+
+    try {
+        const kOrders = JSON.parse(localStorage.getItem(KITCHEN_STORAGE_KEY) || "[]");
+        const found = kOrders.find(o => o.orderId === targetOrderId && o.status === "served" && !o.paid);
+        if (found) {
+            startServedBillFlow(found);
+            return;
+        }
+        const evOrder = JSON.parse(localStorage.getItem(SERVED_EVENT_KEY) || "null");
+        if (evOrder && evOrder.orderId === targetOrderId && !evOrder.paid) {
+            startServedBillFlow(evOrder);
+        }
+    } catch (e) {}
+}
+
+if (kitchenChannel) {
+    kitchenChannel.onmessage = function(ev) {
+        if (ev.data && ev.data.type === "ORDER_SERVED" && ev.data.order) {
+            checkServedOrdersForCustomer();
+        }
+    };
+}
+
+window.addEventListener("storage", function(ev) {
+    if (ev.key === ENT_PASS_KEY) checkEntertainmentBanner();
+    if (ev.key === KITCHEN_STORAGE_KEY || ev.key === SERVED_EVENT_KEY) {
+        checkServedOrdersForCustomer();
+    }
+});
+
+checkServedOrdersForCustomer();
+setInterval(checkServedOrdersForCustomer, 2000);
 
 </script>
 
